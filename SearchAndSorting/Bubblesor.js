@@ -1,9 +1,9 @@
 function bubblesort(arr) {
     let n = arr.length;
 
-    let swapped = false;
-    for (let i = 0; i < n - 1; i++) {
 
+    for (let i = 0; i < n - 1; i++) {
+        let swapped = false;
         for (let j = 0; j < n - 1 - i; j++) {
             if (arr[j] > arr[j + 1]) {
                 let temp = arr[j];
